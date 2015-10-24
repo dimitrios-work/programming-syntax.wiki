@@ -15,12 +15,15 @@ end
 val two ="2"
 val result = switchable match {
   case "1" | "one" => "one"
-  case `two` => "two" //back-ticked variables get compared. First non back-ticked var is used as
-                      //the catch-all case 
+  case `two` => "two" //back-ticked variables get compared. First non 
+                      //back-ticked var is used as the catch-all case 
   case three => { "3"
     println("three: " + three)
-  }   //case three => "3" will just assign "3" to three and result will be empty
-  case _ => "zomg" // catch-all case, in this scenario we'll get : warning: unreachable code due to variable pattern 'three' on line xx
+  }   //case three => "3" will just assign "3" to three and result 
+      //will be empty
+  case _ => "zomg" //catch-all case, in this scenario we'll get: 
+                   //warning: unreachable code due to variable pattern 
+                   //'three' on line xx
 }
 println("result: " + result)
 
