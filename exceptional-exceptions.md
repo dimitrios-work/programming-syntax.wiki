@@ -22,7 +22,6 @@ end
 
 > excepter 3
   3
-
 > excepter 2
   5
 > excepter 1
