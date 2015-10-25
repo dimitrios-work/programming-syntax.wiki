@@ -42,8 +42,8 @@ for times in 0..14
 end
 ```
 
-##scala (no breaks(*) or continues, use methods, comprehensions with guards etc
-             *: actually there is a break since 2.8? Implemented using exceptions)
+##scala (no breaks(*) or continues, use methods, comprehensions with guards etc)
+      *: actually there is a break since 2.8? Implemented using exceptions
 ```
 val rand = scala.util.Random
 var y = 0
