@@ -5,8 +5,7 @@ y=0
 times=0
 loop do
   x+=1
-  next if x % 2 != 0
-  puts(x)
+  x % 2 != 0 ? next : puts(x)
   break if x > 25
 end
 
@@ -41,4 +40,34 @@ for times in 0..14
   x +=1 if y % 2 == 0
   puts y
 end
+```
+
+##scala (no breaks(*) or continues, use methods, comprehensions with guards etc
+             *: actually there is a break since 2.8? Implemented using exceptions)
+```
+val rand = scala.util.Random
+var y = 0
+var x = 0
+var times = 0
+
+while (x<15) {
+  println(x)
+  x+=1
+}
+
+do {
+  println(x)
+  x+=1
+} while (x<15)
+
+for (times <- 0 until 15) {
+  y = rand.nextInt(300)
+  x = if (y % 2 == 0) x+1 
+  println(y)
+}
+
+for (x <- 1 to 10
+  if (x%2 == 0) 
+) yield x*4
+
 ```
