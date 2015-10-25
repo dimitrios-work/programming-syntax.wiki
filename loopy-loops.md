@@ -1,6 +1,8 @@
 ##ruby
 ```
 x=0
+y=0
+times=0
 loop do
   x+=1
   next if x % 2 != 0
@@ -9,8 +11,6 @@ loop do
 end
 
 x=0
-y=0
-times=0
 while times < 15
   times+=1
   y = rand(300)
