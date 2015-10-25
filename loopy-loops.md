@@ -29,7 +29,8 @@ until times > 14
   puts(y)
 end
 
-(0..14).each do |times|  //can't escape with next/break, can be (0..14).each { .. .... ... } instead of do/end
+(0..14).each do |times|  //can't escape with next/break, can be (0..14).each {
+                         // .. .... ... } , instead of do/end
   y = rand(300)
   x += 1 if y % 2 == 0
   puts(y)
