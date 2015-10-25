@@ -1,41 +1,41 @@
 #ifs and butts:
 
 ##ruby:
-    if a > 5
-        puts "1"
-        puts "2"
-    elsif
-        puts "3"
-        puts "4"
-    else
-        puts "5"
-        puts "6"
-    end
+a=2
+res=a<=>2
+if res < 0
+  puts "tiny"
+elsif res > 0
+  puts "huge"
+else
+  puts "2"
+end
 
-    ternary:
-        print “The variable is ” + (var == 10 ? “10” : “Not 10”)
-        a="trolley"; puts (a =~ /.*ll.*/ ? "ahem" : "blah")
+ternary:
+  print “The variable is ” + (var == 10 ? “10” : “Not 10”)
+  a="trolley"; puts (a =~ /.*ll.*/ ? "ahem" : "blah")
+  res==0 ? puts("2") : res>0 ? puts(">2") : puts("<2")
 
 ##java (curly braces not needed for 1liners):
-    if (a>5) {
-        println("yolo")
-    } else {
-        println("yala")
-    };
+if (a>5) {
+  println("yolo")
+} else {
+  println("yala")
+};
 
-    ternary:
-        System.out.println( a==0 ? "yolo" : "yala");       
-        String b="trolley";   System.out.println(Pattern.matches(".*ll.*", b) ? "yey!" : "nay!");
+ternary:
+  System.out.println( a==0 ? "yolo" : "yala");       
+  String b="trolley";   System.out.println(Pattern.matches(".*ll.*", b) ? "yey!" : "nay!");
 
 
 ##scala (curly braces not needed for 1liners):
-    if (true) {
-        println("yolo")
-    } else {
-        println("blah")
-    }
+if (true) {
+  println("yolo")
+} else {
+  println("blah")
+}
 
-    ternary (.. kind of):
-        println (if (i > 4) "yey!" else "nay!")
-        val regexer = """.*ll.*""".r ; b match { case regexer => s"yay!"}
+ternary (.. kind of):
+  println (if (i > 4) "yey!" else "nay!")
+  val regexer = """.*ll.*""".r ; b match { case regexer => s"yay!"}
               
